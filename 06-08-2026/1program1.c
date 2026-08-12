@@ -8,7 +8,7 @@
  5. LINEAR SEARCH 
  6. EXIT
 */
-
+//
 /* variables indentification
    i- use for index
    n- n'th term of array
